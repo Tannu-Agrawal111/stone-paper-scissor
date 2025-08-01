@@ -1,0 +1,31 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../backend"
+		},
+		{
+			"path": "../../../vocationalTrainingProject"
+		},
+		{
+			"path": "../../../finalhackathon"
+		},
+		{
+			"path": "../../../../../Downloads/keeper-app-completed"
+		},
+		{
+			"path": "../../../../../Downloads/keeper-app-part-2-completed"
+		},
+		{
+			"path": "../../../../../Downloads/todo-copy-part1"
+		},
+		{
+			"path": "../../../../../Downloads/todo-copy-part2"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "backend"
+	}
+}
